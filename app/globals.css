@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+/*
+  Thème personnalisé Tailwind v4 (défini directement en CSS, pas de tailwind.config.js).
+  Cela génère automatiquement les classes utilitaires :
+    bg-primaire / text-primaire / border-primaire
+    bg-secondaire / text-secondaire / border-secondaire
+    font-itim / font-merriweather
+*/
+@theme {
+  --color-primaire: #2563eb;
+  --color-secondaire: #f59e0b;
+
+  --font-itim: var(--font-itim-google), cursive;
+  --font-merriweather: var(--font-merriweather-google), serif;
+}
+
+body {
+  font-family: var(--font-merriweather);
+  color: #1f2937;
+}
+
+h1,
+h2,
+h3,
+h4,
+nav {
+  font-family: var(--font-itim);
+}
